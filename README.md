@@ -1,3 +1,4 @@
+[![Open in Codespaces](https://classroom.github.com/assets/launch-codespace-2972f46106e565e64193e422d61a12cf1da4916b45550586e14ef0a7c637dd04.svg)](https://classroom.github.com/open-in-codespaces?assignment_repo_id=22617058)
 # AP CSA Mini‑Project: Data Analysis with Arrays & File Input
 ### Using CSV Files • Arrays of Objects • Algorithms • Data Ethics & Quality
 
@@ -65,12 +66,13 @@ UML_Diagram.png (or UML_Diagram.pdf)
 
 ## 🧩 Step 1 — Choose Your Dataset
 
-**Dataset Name:**  
-**Source / Link:**  
+Dataset name: StateData2020-CDC-Census
+Resource link: https://runestone.academy/ns/books/published/csawesome2/external/_static/datasets/StateData2020-CDC-Census.csv
 
 **What this dataset contains (2–3 sentences):**  
-____________________________________________________________________  
-____________________________________________________________________  
+The dataset contains information on each state in the United States in 2016.
+It primarily collects data on firearm deaths, drug overdose deaths,
+and the percentage of the uninsured.
 
 ---
 
@@ -78,9 +80,11 @@ ____________________________________________________________________
 
 Your guiding question should be something you can answer using your dataset.
 
-**My guiding question:**  
-____________________________________________________________________  
-____________________________________________________________________  
+**My guiding question:**
+What state has the greatest number of deaths due to firearms?
+What state has the lowest percentage of people without health insurance?
+Which states have a death-to-drug-overdose rate greater than 35 in the United States?
+
 
 Examples:
 
@@ -125,9 +129,10 @@ In `Main.java`, you must:
 
 | Attribute Name | CSV Column Name | Column Index # | Notes |
 |----------------|------------------|----------------|-------|
-|                |                  |                |       |
-|                |                  |                |       |
-|                |                  |                |       |
+|      state     |         STATE    |        0       | String |
+| nonInsuredpercentage| Non-insured percentage |   2  | double |
+|totalFirearmDeaths| Firearm Deaths totals in 2016 | 4  | int |
+|drugOverdoseDeathRate|Drug Overdose death rates per 100k population 2016|5 |double|
 
 ---
 
@@ -144,8 +149,9 @@ You must write **at least two algorithms** to analyze your dataset.
 
 **Algorithms I will implement:**
 
-1. __________________________________________  
-2. __________________________________________  
+1. Compare the drug overdose death rate in each state with the value 25. Count how many states have a rate greater than 25.
+2. Get the minimum percentage of non-insured in which state.
+3. Get the maximum total of deaths by firearms, and which state.
 
 Optional extras:  
 - Sorting  
@@ -164,13 +170,19 @@ After analyzing your objects, print:
 - ✔ A clear answer to your guiding question  
 
 **My findings:**  
-____________________________________________________________________  
-____________________________________________________________________  
-____________________________________________________________________  
+There was a total of 52 rows.
+Some states do not have data. States without data
+had the value of -1 in their place.
 
-**My answer to the guiding question:**  
-____________________________________________________________________  
-____________________________________________________________________  
+**My answer to the guiding question:** 
+From my analysis of the data set, I discovered that Texas had the greatest
+number of deaths due to gun violence. 3353 people were recorded to have died
+because of firearms in 2016, showing how gun violence should be a major concern.
+I also discovered that Massachusetts has the lowest percentage of people who are 
+non-insured at 2.6%. From this, I can assume Massachusetts provides good insurance.
+Finally, I discovered that the 5 different states in the United States have a drug
+overdose death rate above 35 per 100,000 population. This is very, very concerning. I
+did not realize how severe the situation was until I answered this question.
 
 ---
 
@@ -206,6 +218,9 @@ Add a UML diagram showing:
 
 Save as `UML_Diagram.png` or `.pdf` in the repo.
 
+<img width="719" height="598" alt="image" src="https://github.com/user-attachments/assets/05720eb5-6319-4f1e-988b-4ffd62f27115" />
+
+
 ---
 
 ## 🛡 Step 8 — Data Ethics & Quality Reflection
@@ -217,10 +232,17 @@ Write a short reflection (3–5 sentences):
 - How trustworthy are your insights?
 
 **My reflection:**  
-____________________________________________________________________  
-____________________________________________________________________  
-____________________________________________________________________  
-____________________________________________________________________  
+A data-quality issue that I found is that some rows may be
+missing information or not have information at all, which can become
+a hindrance. For example, the state of Puerto Rico did not have any recorded data
+for several areas of the data set and was replaced by the value "-1". This
+could lead to problems in the future. Though my dataset came from official sources, my data
+may still be susceptible to bias or misinput of data. Incomplete
+or inaccurate data can lead to unreliable results that may
+pose a problem, like in this situation, deaths by firearms, which are insignificant
+or not of concern. I believe my insights on how concerned people should be about
+gun violence, drug overdoses, and insurance are reasonable but not perfect, as I
+don't have statistics that differentiate what values are significant and what is not.
 
 ---
 
